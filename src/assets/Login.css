@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins",sans-serif;
+}
+body{
+    background-color: #f6f7f9;
+}
+.page{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.logo{
+    position: absolute;
+    top: 40px;
+    left: 50px;
+    display: flex;
+    align-items: center;
+    font-size: 25px;
+    color: #111827;
+}
+.logo-icon{
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: #3b82f6;
+}
+.login-card{
+width: 480px;
+background: white;
+border: 1px solid #e5e7eb;
+border-radius: 12px;
+padding: 50px;
+}
+.sub-title{
+    color: #90929d;
+    font-size: 16px;
+    margin-bottom: 10px; 
+}
+h1{
+    font-size: 47px;
+    margin-bottom: 34px;
+    color: #31333c;
+}
+.login-card input{
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 18px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    font-size: 15px;
+}
+.options{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+.remember{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #374151;
+}
+.options a{
+    color: #2563eb;
+}
+.primary-btn{
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    background: #3b82f6;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+.Google-btn{
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    background: white;
+    font-size: 15px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.Google-btn img{
+    width: 20px;
+}
+.message{
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+.sign-up{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #6b7280;
+}
+.sign-up a{
+    color: #2563eb;
+    
+}

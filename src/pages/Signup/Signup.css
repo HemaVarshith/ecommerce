@@ -1,0 +1,10 @@
+.sub-title{
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+.link{
+    color: #1976d2;
+    cursor: pointer;
+    font-weight: bold;
+}
