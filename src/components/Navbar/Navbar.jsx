@@ -196,7 +196,7 @@ const fetchUserDetails = () => {
             </div>
 
             <div className="detail-card">
-              <span>Phone</span>
+              <span>Phone Number</span>
               <h4>{userDetails.phone_number || "Not added"}</h4>
             </div>
 
